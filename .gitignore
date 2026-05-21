@@ -1,0 +1,28 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PDFs — don't commit arbitrary PDFs by default
+*.pdf
+# but keep the sample PDFs in test_pdfs/
+!test_pdfs/*.pdf
+
+# Editor
+*.swp
+*.swo
+.vscode/
+.idea/
